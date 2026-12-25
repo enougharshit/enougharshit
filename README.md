@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/intro.svg" width="100%" alt="Hi, I'm Arshit" />
+<img src="assets/intro.svg" width="100%" alt="Hi, I'm Harshit" />
 
 <img src="assets/h-projects.svg" width="100%" alt="My Projects" />
 
