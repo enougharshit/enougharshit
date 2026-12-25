@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:06b6d4&height=200&section=header&text=Hey%2C%20I%27m%20Arshit&fontSize=48&fontColor=ffffff&fontAlignY=35" width="100%" alt="Hey, HARSHIT" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:06b6d4&height=200&section=header&text=Hey%2C%20I%27m%20HARSHIT&fontSize=48&fontColor=ffffff&fontAlignY=35" width="100%" alt="Hey, HARSHIT" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=500&lines=I+build+things+with+code;AI+%7C+Web+%7C+Search;Always+learning+something+new" alt="I build things with code" />
 
